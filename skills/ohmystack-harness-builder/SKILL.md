@@ -1,5 +1,5 @@
 ---
-name: mstack-harness-builder
+name: ohmystack-harness-builder
 description: Create the initial project harness for greenfield projects. Use when starting a new project, scaffolding the foundation, setting up architecture skeleton, creating project structure, or when the user asks for harness, bootstrap, scaffold, or initial setup. Generates Architecture.md, folder structure, and lightweight conventions without over-constraining the codebase.
 ---
 
