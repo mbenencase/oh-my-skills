@@ -1,5 +1,5 @@
 ---
-name: ears-coding
+name: ohmystack-bdd
 description: Use when developing software features, implementing requirements, writing acceptance criteria, or clarifying what code should do. Apply EARS patterns to write clear requirements before coding, then optionally derive Gherkin scenarios for tests. Triggers on feature requests, implement X, add functionality, write tests, clarify requirements, or any coding task that benefits from structured specs.
 ---
 
